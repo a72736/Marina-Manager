@@ -27,7 +27,7 @@ const config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'marina_manager', // Usually your GitHub org/user name.
+  organizationName: 'a72736', // Usually your GitHub org/user name.
   projectName: 'Marina-Manager', // Usually your repo name.
   trailingSlash: false,
   onBrokenLinks: 'throw',
