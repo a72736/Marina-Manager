@@ -1,0 +1,6 @@
+
+* **Ligação entre entidades:** Cada estadia (`Stay`) associa uma embarcação (`vessel_reg`) a um posto (`berth_id`). O posto mantém em `current_vessel` a embarcação atualmente atracada.
+* **Alocação de vagas:** `find_suitable_berth(length, draft)` ordena as vagas livres por `max_length` crescente e devolve a primeira que cumpra `max_length >= length` e `max_draft >= draft`.
+* **Faturação no check-out:** O custo base diário é de `2.50€` por metro de comprimento da embarcação (`DAILY_RATE_PER_METER`). A este valor acrescem `3.00€`/dia (`WATER_FEE_PER_DAY`) se `use_water` for verdadeiro e `5.00€`/dia (`POWER_FEE_PER_DAY`) se `use_power` for verdadeiro.
+
+---

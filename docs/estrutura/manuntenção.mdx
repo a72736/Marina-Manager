@@ -1,0 +1,10 @@
+
+* **Base de dados (`main_2.py` / `storage`):** Carregada no arranque (`load_database()`) e gravada em disco (`save_database(vn.vessels, bm.berths, sm.stays)`), inclusive no encerramento limpo ou interrupção por `KeyboardInterrupt`.
+* **Backups (`backups_2.py`):** A função `criar_backup()` copia `marina_data.json` para `backups/` com sufixo de data/hora (`marina_backup_AAAAMMDD_HHMMSS.json`).
+* **Relatórios e exportação (`f_reports_2.py` e `reports`):**
+  * `ReportManager` (`f_reports_2.py`) recebe listas de `vessels`, `berths` e `stays` para calcular resumo de ocupação, listar estadias em atraso e exportar estadias para `relatorio_estadias.csv`.
+  * O `main_2.py` e o `test_reports.py` invocam funções do módulo `reports` (`gerar_relatorio_ocupacao`, `gerar_relatorio_financeiro` e `gerar_relatorio_alertas`) sobre os dicionários `bm.berths` e `sm.stays`.
+* **Auditoria (`logs_2.py`):** `configurar_logger()` configura o logger `MarinaAudit` com escrita em `marina_audit.log` (`UTF-8`) no formato `"%(asctime)s | %(levelname)s | %(message)s"`.
+* **Testes e operação (`test_reports.py`, `testes_2.py`, `MANUAL_CLI.md`):** Cobrem cálculos de relatórios/alertas, regras de tarifa e validação de comprimento, e o fluxo da aplicação CLI.
+
+---
