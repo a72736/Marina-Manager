@@ -1,38 +1,43 @@
-# Marina Manager CLI
+# Website
 
-Aplicacao de consola em Python para gestao logistica de marinas, embarcacoes, postos de amarracao e estadias.
+This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
-**Unidade Curricular:** Ambientes de Desenvolvimento Colaborativo (ISE - Universidade do Algarve)  
-**Docentes:** Pedro Guerreiro, Pedro Santos
+## Installation
 
----
+```bash
+npm install
+```
 
-## Equipa de Desenvolvimento
-* **Hugo Coelho** (`a72736`)
-* **Joao Gabriel** (`JGabriel47`)
-* **Marisa Silverio** (`a94136`)
-* **Rafael Coelho** (`rafael-scoelho`)
+**Note**: feel free to use the package manager of your choice.
 
----
+## Local Development
 
-## Requisitos e Execucao
-* **Linguagem:** Python 3.8 ou superior (sem dependencias externas graficas ou web).
+```bash
+npm run start
+```
 
-Para executar a aplicacao no terminal:
-1. Clonar o repositorio e mudar para o ramo `desenvolvimento`
-2. Executar `python3 main.py`
+This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
 
-Para correr os testes unitarios aos relatorios:
-`python3 -m unittest test_reports.py`
+## Build
 
----
+```bash
+npm run build
+```
 
-## Estrutura do Projeto
-* `main.py` — Ponto de entrada da aplicacao e menus interativos de consola.
-* `vessels.py` — Operacoes CRUD e validacoes tecnicas de embarcacoes.
-* `berths.py` — Gestao de pontoes, vagas e verificacao de compatibilidade.
-* `stays` — Registo de check-in, check-out e calculo tarifario.
-* `reports.py` — Relatorios de ocupacao do cais, faturacao e alertas operacionais.
-* `backups.py` / `logs.py` — Salvaguarda de dados e registo de auditoria.
-* `testes.py` / `test_reports.py` — Testes unitarios as funcoes de validacao e relatorios.
-* `docs/MANUAL_CLI.md` — Guia detalhado de operacao para utilizadores.
+This command generates static content into the `build` directory and can be served using any static contents hosting service.
+
+## Deployment
+
+Using SSH:
+
+```bash
+USE_SSH=true npm run deploy
+```
+
+Not using SSH:
+
+```bash
+GIT_USER=<Your GitHub username> npm run deploy
+```
+
+If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
