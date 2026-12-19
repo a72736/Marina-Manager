@@ -19,10 +19,6 @@ jobs:
     permissions:
       contents: read
 
-    defaults:
-      run:
-        working-directory: MarinaManager
-
     steps:
       - uses: actions/checkout@v6
         with:
@@ -31,7 +27,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
-          cache-dependency-path: MarinaManager/package-lock.json
+          cache-dependency-path: package-lock.json
 
       - name: Install dependencies
         run: npm ci
@@ -41,7 +37,7 @@ jobs:
       - name: Upload Build Artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: MarinaManager/build
+          path: build
 
   deploy:
     name: Deploy to GitHub Pages
