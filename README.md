@@ -32,7 +32,7 @@ O projeto está configurado para o repositório `a72736/Marina-Manager` e para o
 
 Os pushes em `desenvolvimento` e os pull requests para ambas as branches executam apenas a compilação, sem publicar. A publicação requer permissão para alterar o repositório e as definições de Pages.
 
-Se utilizar outro utilizador/repositório, atualize `url`, `baseUrl`, `organizationName`, `projectName` e as ligações GitHub em `docusaurus.config.js`, `src/pages/index.js` e `docs/marina/manual.md`.
+Se utilizar outro utilizador/repositório, atualize `url`, `baseUrl`, `organizationName`, `projectName` e as ligações GitHub em `docusaurus.config.js`, `src/pages/index.js` e `docs/Manual/manual.md`.
 
 ## Aplicação Python
 
