@@ -52,7 +52,7 @@ export default function Home() {
             <p className={styles.kicker}>GESTÃO NÁUTICA · PYTHON CLI</p>
             <h1>A sua marina,<br/><em>sob controlo.</em></h1>
             <p className={styles.lead}>Da chegada à partida, organize embarcações, postos de amarração e estadias numa aplicação de consola para operadores de cais e capitanias.</p>
-            <div className={styles.actions}><Link className={styles.primary} to="/docs/marina/manual">Consultar manual <span aria-hidden="true">→</span></Link><Link className={styles.secondary} to={repo}>Ver código no GitHub ↗</Link></div>
+            <div className={styles.actions}><Link className={styles.primary} to="/docs/Manual de utilização">Consultar manual <span aria-hidden="true">→</span></Link><Link className={styles.secondary} to={repo}>Ver código no GitHub ↗</Link></div>
           </div>
           <MarinaView/>
         </div>
@@ -66,7 +66,7 @@ export default function Home() {
       </section>
       <section className={styles.demo} id="demonstracao">
         <div className={styles.wrap + ' ' + styles.split}>
-          <div><p className={styles.kicker}>DEMONSTRAÇÃO</p><h2>Direto ao essencial.</h2><p className={styles.intro}>Escolha uma opção no menu principal e siga as instruções do terminal. Uma interface de linha de comandos para cada etapa da operação.</p><Link className={styles.textLink} to="/docs/marina/manual">Conhecer o menu completo →</Link></div>
+          <div><p className={styles.kicker}>DEMONSTRAÇÃO</p><h2>Direto ao essencial.</h2><p className={styles.intro}>Escolha uma opção no menu principal e siga as instruções do terminal. Uma interface de linha de comandos para cada etapa da operação.</p><Link className={styles.textLink} to="/docs/Manual de utilização">Conhecer o menu completo →</Link></div>
           <figure className={styles.terminal}><div className={styles.terminalHeader}><span aria-hidden="true">● ● ●</span><span>Marina Manager CLI</span></div>
             <pre>{'MARINAMANAGER CLI — GESTÃO DE MARINAS\n─────────────────────────────────\n1. Gestão de embarcações\n2. Gestão de pontões e vagas\n3. Controlo de tráfego e estadias\n4. Relatórios e estatísticas\n5. Guardar dados em disco\n6. Criar backup de segurança\n0. Gravar e sair\n\nOpção: _'}</pre>
             <figcaption>Representação ilustrativa do menu; não executa o programa.</figcaption>
@@ -76,7 +76,7 @@ export default function Home() {
       <section className={styles.section} id="comecar"><div className={styles.wrap}><h2>Explore o projeto.</h2><p className={styles.intro}>Consulte o código-fonte, conheça os requisitos e siga o manual de operação.</p><div className={styles.steps}>
         <article><h3>Obter o código</h3><p>Consulte o repositório e os módulos Python.</p><Link className={styles.textLink} to={repo}>GitHub ↗</Link></article>
         <article><h3>Preparar o ambiente</h3><p>Instale o Python 3 e verifique as dependências do projeto.</p></article>
-        <article><h3>Consultar o manual</h3><p>Conheça os menus, funções e boas práticas.</p><Link className={styles.textLink} to="/docs/marina/manual">Documentação →</Link></article>
+        <article><h3>Consultar o manual</h3><p>Conheça os menus, funções e boas práticas.</p><Link className={styles.textLink} to="/docs/Manual de utilização">Documentação →</Link></article>
       </div></div></section>
     </main>
   </Layout>;
