@@ -2,6 +2,7 @@
   "label": "Documentação técnica",
   "position": 3,
   "link": {
-    "type": "generated-index"
+    "type": "generated-index",
+    "id": "Estrutura/estrutura"
   }
 }
