@@ -76,10 +76,3 @@ Dicionário `stays: Dict[str, dict]` indexado por ID sequencial formatado (`stay
 
 ---
 
-{
-  "label": "Documentação técnica",
-  "position": 3,
-  "link": {
-    "type": "generated-index"
-  }
-}

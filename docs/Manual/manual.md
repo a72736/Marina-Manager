@@ -39,11 +39,4 @@ O projeto fornecido contém referências a módulos que não estão presentes na
 
 O [manual original](https://github.com/a72736/Marina-Manager/blob/desenvolvimento/reports/MANUAL_CLI.md) permanece no projeto.
 
-{
-  "label": "Manual de operação",
-  "position": 2,
-  "link": {
-    "type": "doc",
-    "id": "Manual/manual"
-  }
-}
+

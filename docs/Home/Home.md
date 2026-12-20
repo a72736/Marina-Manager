@@ -26,11 +26,3 @@ O **Marina Manager** é um sistema de gestão logística e operacional de marina
 * **[[Estrutura de Pastas do Projeto]]** — Organização dos módulos e documentação do repositório.
 * **[[Guia de Execução e Fluxo Git]]** — Instruções de instalação, testes unitários e metodologia colaborativa.
 
-{
-  "label": "Início",
-  "position": 1,
-  "link": {
-    "type": "doc",
-    "id": "Home/Home"
-  }
-}
