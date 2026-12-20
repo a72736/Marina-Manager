@@ -6,9 +6,9 @@ import styles from './index.module.css';
 
 const repo = 'https://github.com/a72736/Marina-Manager';
 const docsRoutes = {
-  manual: '/docs/Manual/manual',
-  estrutura: '/docs/Documentação/estrutura',
-  homeDoc: '/docs/Home/Home',
+  manual: '/docs/Manual/manual/',
+  estrutura: '/docs/Documentação/estrutura/',
+  homeDoc: '/docs/Home/Home/',
 };
 
 const features = [
