@@ -59,7 +59,7 @@ export default function Home() {
             <h1>A sua marina,<br/><em>sob controlo.</em></h1>
             <p className={styles.lead}>Da chegada à partida, organize embarcações, postos de amarração e estadias numa aplicação de consola para operadores de cais e capitanias.</p>
             <div className={styles.actions}>
-              <Link className={styles.primary} to={docsRoutes.manual}>Consultar manual <span aria-hidden="true">→</span></Link>
+              <Link className={styles.primary} to={'/docs/Manual/'}>Consultar manual <span aria-hidden="true">→</span></Link>
               <Link className={styles.secondary} to={repo}>Ver código no GitHub ↗</Link>
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function Home() {
             <p className={styles.kicker}>DEMONSTRAÇÃO</p>
             <h2>Direto ao essencial.</h2>
             <p className={styles.intro}>Escolha uma opção no menu principal e siga as instruções do terminal. Uma interface de linha de comandos para cada etapa da operação.</p>
-            <Link className={styles.textLink} to={docsRoutes.manual}>Conhecer o menu completo →</Link>
+            <Link className={styles.textLink} to={'/docs/Manual/'}>Conhecer o menu completo →</Link>
           </div>
           <figure className={styles.terminal}><div className={styles.terminalHeader}><span aria-hidden="true">● ● ●</span><span>Marina Manager CLI</span></div>
             <pre>{'MARINAMANAGER CLI — GESTÃO DE MARINAS\n─────────────────────────────────\n1. Gestão de embarcações\n2. Gestão de pontões e vagas\n3. Controlo de tráfego e estadias\n4. Relatórios e estatísticas\n5. Guardar dados em disco\n6. Criar backup de segurança\n0. Gravar e sair\n\nOpção: _'}</pre>
@@ -97,9 +97,9 @@ export default function Home() {
             <article>
               <h3>Consultar o manual</h3>
               <p>Conheça os menus, funções e boas práticas.</p>
-              <Link className={styles.textLink} to={docsRoutes.manual}>Documentação →</Link>
+              <Link className={styles.textLink} to={'/docs/Manual/'}>Documentação →</Link>
               {' · '}
-              <Link className={styles.textLink} to={docsRoutes.estrutura}>Estrutura de dados →</Link>
+              <Link className={styles.textLink} to={'/docs/Estrutura'}>Estrutura de dados →</Link>
             </article>
           </div>
         </div>
