@@ -1,3 +1,9 @@
+---
+title: Home
+description: Home.
+---
+
+
 # Bem-vindo à Wiki do Marina Manager
 
 O **Marina Manager** é um sistema de gestão logística e operacional de marinas desenvolvido em Python (interface CLI), concebido para centralizar a administração de embarcações, postos de amarração, controlo de tráfego (*check-in* / *check-out*), faturação, relatórios analíticos e cópias de segurança, servindo de base estruturada para uma futura evolução web e móvel.
