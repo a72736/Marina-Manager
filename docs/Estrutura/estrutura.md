@@ -75,3 +75,11 @@ Dicionário `stays: Dict[str, dict]` indexado por ID sequencial formatado (`stay
 * **Testes e operação (`test_reports.py`, `testes_2.py`, `MANUAL_CLI.md`):** Cobrem cálculos de relatórios/alertas, regras de tarifa e validação de comprimento, e o fluxo da aplicação CLI.
 
 ---
+
+{
+  "label": "Documentação técnica",
+  "position": 3,
+  "link": {
+    "type": "generated-index"
+  }
+}
