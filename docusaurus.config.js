@@ -44,7 +44,7 @@ const config = {
       style: 'dark',
       links: [
         {title: 'Marina Manager', items: [{label: 'Funcionalidades', to: '/#funcionalidades'}, {label: 'Demonstração', to: '/#demonstracao'}]},
-        {title: 'Recursos', items: [{label: 'Manual de operação', to: '/docs/Manual/manual/'}, {label: 'Código-fonte no GitHub', href: repo}]},
+        {title: 'Recursos', items: [{label: 'Manual de operação', to: '/docs/Manual/'}, {label: 'Código-fonte no GitHub', href: repo}]},
       ],
       copyright: 'Marina Manager — Projeto de gestão de marinas.',
     },
